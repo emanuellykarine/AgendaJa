@@ -7,7 +7,7 @@ django-cors-headers==4.9.0
 fastapi==0.141.1
 uvicorn==0.54.0
 # CLIENTE SOAP EM PYTHON
-zeep==4.3.3
+zeep==5.0.0
 # COMUNICAÇÃO HTTP
 requests==2.34.2
 # UTILIDADES
